@@ -1,0 +1,7 @@
+{
+  "DB_USER": "postgres",
+  "DB_PASSWORD": "Doctorgp1.080233660",
+  "DB_HOST": "localhost",
+  "DB_PORT": "5432",
+  "DB_NAME": "cafe_fausse"
+}

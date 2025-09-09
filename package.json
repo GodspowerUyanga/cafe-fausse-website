@@ -1,0 +1,32 @@
+{
+  "name": "cafe-fausse-website",
+  "version": "1.0.0",
+  "description": "Full-stack web application for Café Fausse, an elegant fine-dining restaurant. Built with React (frontend) and Flask/PostgreSQL (backend) to provide an intuitive website with menu browsing, photo gallery, about page, newsletter signup, and a reservation system that checks availability and assigns tables. Responsive UI/UX using CSS Grid/Flexbox.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GodspowerUyanga/cafe-fausse-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GodspowerUyanga/cafe-fausse-website/issues"
+  },
+  "homepage": "https://github.com/GodspowerUyanga/cafe-fausse-website#readme",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
