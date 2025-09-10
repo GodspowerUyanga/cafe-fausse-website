@@ -1,35 +1,137 @@
+/* ================================
+   Café Fausse - About Section Styles
+    Designed by Godspower Uyanga
+=================================== */
+
 .about-section {
-  padding: 4rem 2rem;
-  background-color: #fdf8f5;
-  text-align: center;
-}
-
-.about-title {
-  font-size: 2.5rem;
-  font-weight: bold;
-  margin-bottom: 2rem;
-  color: #4b3b2f; /* coffee-tone color */
-}
-
-.about-content {
+  padding: 6rem 2rem;
+  background: linear-gradient(120deg, #fdf8f5 0%, #f7efe9 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
 }
 
-.about-text {
-  max-width: 700px;
-  text-align: left;
+/* Section Title */
+.about-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
   color: #3a2c23;
-  font-size: 1.1rem;
-  line-height: 1.8;
+  margin-bottom: 3rem;
+  text-align: center;
+  position: relative;
 }
 
+.about-title::after {
+  content: "";
+  width: 100px;
+  height: 4px;
+  background: #a9745b; /* coffee-gold accent */
+  display: block;
+  margin: 1rem auto 0;
+  border-radius: 2px;
+}
+
+/* Content Layout */
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+}
+
+/* About Text */
+.about-text {
+  font-size: 1.125rem;
+  line-height: 1.9;
+  color: #3a2c23;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+}
+
+.about-text strong {
+  color: #a9745b;
+}
+
+/* Highlight Boxes (Mission, Vision, Values) */
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.highlight-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.highlight-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.highlight-box h3 {
+  font-size: 1.5rem;
+  color: #3a2c23;
+  margin-bottom: 1rem;
+}
+
+.highlight-box p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #5a4a3b;
+}
+
+/* Image */
 .about-image img {
   width: 100%;
-  max-width: 700px;
-  border-radius: 15px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
   object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .about-title {
+    font-size: 2.4rem;
+  }
+
+  .highlight-box {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .about-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
 }

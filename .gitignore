@@ -9,3 +9,6 @@ backend/__pycache__/
 
 # VS Code settings
 .vscode/
+
+node_modules/
+.vercel

@@ -6,27 +6,39 @@
   "private": true,
   "scripts": {
     "start": "concurrently \"npm run server\" \"npm run client\"",
-    "server": "cd backend && npm start",
+    "server": "cd backend && flask run",
     "client": "cd frontend && npm start",
-    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "cd frontend && npm run build",
+    "serve": "cd frontend && npx serve -s build",
+    "test": "cd frontend && npm test",
+    "eject": "cd frontend && npm run eject",
+    "install-all": "npm install && cd backend && pip install -r requirements.txt && cd ../frontend && npm install"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/GodspowerUyanga/cafe-fausse-website.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "react",
+    "flask",
+    "postgresql",
+    "fullstack",
+    "restaurant",
+    "cafe"
+  ],
+  "author": "Godspower Uyanga",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/GodspowerUyanga/cafe-fausse-website/issues"
   },
-  "homepage": "https://github.com/GodspowerUyanga/cafe-fausse-website#readme",
+  "homepage": ".",
   "dependencies": {
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "react-scripts": "^5.0.1"
   },
   "devDependencies": {
-    "concurrently": "^9.2.1"
+    "concurrently": "^9.2.1",
+    "serve": "^14.2.1"
   }
 }

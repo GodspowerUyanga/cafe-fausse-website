@@ -3,23 +3,29 @@ import './Gallery.css';
 
 const galleryItems = [
   {
-    image: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb',
+    image: '/images/gallery-ribeye-steak.webp',
+    title: 'Modern Steak',
+    description: 'Café Fausse blends sleek design with a relaxing atmosphere, perfect for enjoying your favorite Steak.',
+  },
+
+  {
+    image: '/images/gallery-cafe-interior.webp',
     title: 'Modern Elegance',
     description: 'Café Fausse blends sleek design with a relaxing atmosphere, perfect for enjoying your favorite coffee.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1600891964599-f61ba0e24092',
+    image: '/images/gallery-special-event.webp',
     title: 'Bohemian Vibes',
     description: 'Eclectic décor and warm colors create a vibrant space for casual gatherings at Café Fausse.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93',
+    image: '/images/home-cafe-fausse.webp',
     title: 'Rustic Comfort',
     description: 'Wooden tables, soft lighting, and cozy seating make Café Fausse a home away from home.',
   },
 
    {
-    image: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90',
+    image: 'https://images.squarespace-cdn.com/content/v1/63dde481bbabc6724d988548/1db486dd-0d77-41e4-9d16-ba013798e075/10.jpeg',
     title: 'Sunlit Tables',
     description: 'Enjoy your coffee in a bright and airy corner, with sunlight enhancing every sip.',
   },
@@ -31,7 +37,7 @@ const galleryItems = [
   },
 
   {
-    image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f',
+    image: 'https://images.stockcake.com/public/c/a/c/caceb267-25de-4880-bbbb-4a822723273f_large/cozy-indoor-ambiance-stockcake.jpg',
     title: 'Sunny Corner',
     description: 'Natural sunlight fills our café, enhancing the aroma of freshly brewed coffee and pastries.',
   },
@@ -49,7 +55,7 @@ const galleryItems = [
   },
 
   {
-    image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80',
+    image: 'https://static.vecteezy.com/system/resources/thumbnails/054/446/834/small_2x/a-spacious-indoor-garden-features-an-abundance-of-greenery-and-natural-light-providing-a-serene-escape-with-comfortable-seating-for-visitors-to-enjoy-nature-s-beauty-and-tranquility-photo.jpg',
     title: 'Verdant Oasis',
     description: 'Step into a lush indoor garden at Café Fausse, where sunlight filters through large glass windows, illuminating a vibrant array of greenery. This serene setting offers a tranquil escape, perfect for savoring your favorite coffee amidst nature\'s beauty.'
    }  

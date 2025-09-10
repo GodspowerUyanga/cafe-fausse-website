@@ -1,0 +1,52 @@
+2025-09-10 08:15:38,272 [INFO] Loaded database configuration successfully.
+2025-09-10 08:15:38,367 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-10 08:15:38,367 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-10 08:15:56,259 [INFO] Home route accessed.
+2025-09-10 08:15:56,263 [INFO] 127.0.0.1 - - [10/Sep/2025 08:15:56] "GET / HTTP/1.1" 200 -
+2025-09-10 08:17:02,370 [INFO] Loaded database configuration successfully.
+2025-09-10 08:17:02,460 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-10 08:17:02,460 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-10 08:17:46,603 [INFO] 127.0.0.1 - - [10/Sep/2025 08:17:46] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 08:17:47,217 [INFO] Updated existing customer: godspoweruyanga3@gmail.com
+2025-09-10 08:17:47,256 [INFO] Reservation created: Customer godspoweruyanga3@gmail.com, Table 18, Time 2025-09-10 10:17:00
+2025-09-10 08:17:47,258 [INFO] 127.0.0.1 - - [10/Sep/2025 08:17:47] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 08:19:14,350 [INFO] 127.0.0.1 - - [10/Sep/2025 08:19:14] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 08:19:14,617 [INFO] Updated existing customer: godspower.uyanga@interswitchng.com
+2025-09-10 08:19:14,627 [INFO] Reservation created: Customer godspower.uyanga@interswitchng.com, Table 8, Time 2025-09-10 09:19:00
+2025-09-10 08:19:14,627 [INFO] 127.0.0.1 - - [10/Sep/2025 08:19:14] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 08:21:36,805 [INFO] 127.0.0.1 - - [10/Sep/2025 08:21:36] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 08:21:37,074 [INFO] Updated existing customer: godspower.uyanga@interswitchng.com
+2025-09-10 08:21:37,082 [INFO] Reservation created: Customer godspower.uyanga@interswitchng.com, Table 27, Time 2025-09-10 08:23:00
+2025-09-10 08:21:37,084 [INFO] 127.0.0.1 - - [10/Sep/2025 08:21:37] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 08:24:55,586 [INFO] Home route accessed.
+2025-09-10 08:24:55,589 [INFO] 127.0.0.1 - - [10/Sep/2025 08:24:55] "GET / HTTP/1.1" 200 -
+2025-09-10 08:24:56,195 [INFO] Home route accessed.
+2025-09-10 08:24:56,195 [INFO] 127.0.0.1 - - [10/Sep/2025 08:24:56] "GET / HTTP/1.1" 200 -
+2025-09-10 08:29:20,806 [INFO] 127.0.0.1 - - [10/Sep/2025 08:29:20] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 08:29:21,075 [INFO] Updated existing customer: godspower.uyanga@interswitchng.com
+2025-09-10 08:29:21,096 [INFO] Reservation created: Customer godspower.uyanga@interswitchng.com, Table 30, Time 2025-09-10 10:29:00
+2025-09-10 08:29:21,099 [INFO] 127.0.0.1 - - [10/Sep/2025 08:29:21] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 08:50:30,461 [INFO] Loaded database configuration successfully.
+2025-09-10 08:50:30,590 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-10 08:50:30,591 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-10 08:50:40,218 [INFO] Home route accessed.
+2025-09-10 08:50:40,220 [INFO] 127.0.0.1 - - [10/Sep/2025 08:50:40] "GET / HTTP/1.1" 200 -
+2025-09-10 10:17:23,252 [INFO] Loaded database configuration successfully.
+2025-09-10 10:17:23,403 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-10 10:17:23,403 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-10 10:33:20,964 [INFO] 127.0.0.1 - - [10/Sep/2025 10:33:20] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 10:33:21,567 [INFO] Updated existing customer: godspoweruyanga3@gmail.com
+2025-09-10 10:33:21,607 [INFO] Reservation created: Customer godspoweruyanga3@gmail.com, Table 3, Time 2025-09-10 00:33:00
+2025-09-10 10:33:21,607 [INFO] 127.0.0.1 - - [10/Sep/2025 10:33:21] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 10:54:28,312 [INFO] 127.0.0.1 - - [10/Sep/2025 10:54:28] "OPTIONS /reservations HTTP/1.1" 200 -
+2025-09-10 10:54:28,580 [INFO] Updated existing customer: godspoweruyanga3@gmail.com
+2025-09-10 10:54:28,599 [INFO] Reservation created: Customer godspoweruyanga3@gmail.com, Table 5, Time 2025-09-10 00:54:00
+2025-09-10 10:54:28,601 [INFO] 127.0.0.1 - - [10/Sep/2025 10:54:28] "POST /reservations HTTP/1.1" 200 -
+2025-09-10 12:35:22,528 [INFO] 127.0.0.1 - - [10/Sep/2025 12:35:22] "OPTIONS /newsletter HTTP/1.1" 200 -
+2025-09-10 12:35:23,214 [INFO] Updated existing customer: godspower.uyanga@interswitchng.com
+2025-09-10 12:35:23,214 [INFO] Newsletter signup: godspower.uyanga@interswitchng.com
+2025-09-10 12:35:23,214 [INFO] 127.0.0.1 - - [10/Sep/2025 12:35:23] "POST /newsletter HTTP/1.1" 200 -

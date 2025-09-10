@@ -72,42 +72,46 @@ function Reservations() {
               <h3 className="receipt-title">Reservation Confirmed</h3>
               <p className="receipt-confirmation-date">Confirmed on: {confirmationDate}</p>
             </div>
-            <p className="receipt-message">
-              Dear {confirmedData.name}, your reservation at Café Fausse has been successfully confirmed. We are delighted to host you for an exquisite dining experience.
-            </p>
+            <div className="receipt-message-container">
+              <p className="receipt-message">
+                Dear {confirmedData.name}, your reservation at Café Fausse has been successfully confirmed. We are delighted to host you for an exquisite dining experience.
+              </p>
+            </div>
             <div className="receipt-details">
-              <table>
+              <table className="details-table">
                 <tbody>
                   <tr>
-                    <td><strong>Table Number:</strong></td>
-                    <td>{tableNumber || 'N/A'}</td>
+                    <td className="label">Table Number:</td>
+                    <td className="value">{tableNumber || 'N/A'}</td>
                   </tr>
                   <tr>
-                    <td><strong>Name:</strong></td>
-                    <td>{confirmedData.name}</td>
+                    <td className="label">Name:</td>
+                    <td className="value">{confirmedData.name}</td>
                   </tr>
                   <tr>
-                    <td><strong>Date & Time:</strong></td>
-                    <td>{new Date(confirmedData.timeSlot).toLocaleString()}</td>
+                    <td className="label">Date & Time:</td>
+                    <td className="value">{new Date(confirmedData.timeSlot).toLocaleString()}</td>
                   </tr>
                   <tr>
-                    <td><strong>Number of Guests:</strong></td>
-                    <td>{confirmedData.guests}</td>
+                    <td className="label">Number of Guests:</td>
+                    <td className="value">{confirmedData.guests}</td>
                   </tr>
                   <tr>
-                    <td><strong>Email:</strong></td>
-                    <td>{confirmedData.email}</td>
+                    <td className="label">Email:</td>
+                    <td className="value">{confirmedData.email}</td>
                   </tr>
                   <tr>
-                    <td><strong>Phone:</strong></td>
-                    <td>{confirmedData.phone || 'Not provided'}</td>
+                    <td className="label">Phone:</td>
+                    <td className="value">{confirmedData.phone || 'Not provided'}</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p className="receipt-thanks">
-              A confirmation email has been sent to {confirmedData.email}. Should you need to make any changes or have special requests, please contact our reservations team at +234 7068535088 or email reservations@cafefausse.com. We look forward to serving you.
-            </p>
+            <div className="receipt-thanks-container">
+              <p className="receipt-thanks">
+                A confirmation email has been sent to {confirmedData.email}. Should you need to make any changes or have special requests, please contact our reservations team at +234 7068535088 or email reservations@cafefausse.com. We look forward to serving you.
+              </p>
+            </div>
             <div className="receipt-buttons">
               <button onClick={handleDownload} className="download-button">Download Receipt</button>
               <Link to="/" className="cta-button confirmation-button">Return to Home</Link>

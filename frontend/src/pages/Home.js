@@ -15,7 +15,7 @@ function Home() {
         />
         <div className="hero-overlay">
           <h1>Welcome to Café Fausse</h1>
-          <p>Experience the pinnacle of gourmet dining and exquisite coffee at <strong>No 23 Banana Island, Lagos</strong>.</p>
+          <p>Experience the pinnacle of gourmet dining and exquisite coffee at <strong>1234 Culinary Ave, Suite 100, Washington, DC 20002</strong>.</p>
           <p>Elegant interiors, hand-crafted beverages, and gourmet dishes await you.</p>
           <Link to="/reservations" className="cta-button">Reserve Your Table</Link> {/* Changed button to Link */}
         </div>
@@ -86,12 +86,12 @@ function Home() {
         <h2>Our Happy Guests</h2>
         <div className="testimonial-grid">
           <div className="testimonial">
-            <p>"Café Fausse is a sanctuary of taste and elegance. Every visit is unforgettable!"</p>
-            <span>- Aisha K.</span>
+            <p>“Exceptional ambiance and unforgettable flavors.” </p>
+            <span>- Gourmet Review</span>
           </div>
           <div className="testimonial">
-            <p>"The ambience, coffee, and dishes are all perfect. A must-visit in Lagos."</p>
-            <span>- Emeka O.</span>
+            <p>“A must-visit restaurant for food enthusiasts.” </p>
+            <span>- The Daily Bite</span>
           </div>
         </div>
       </div>
@@ -100,9 +100,9 @@ function Home() {
       <div className="awards-section">
         <h2>Awards & Recognition</h2>
         <ul>
-          <li>Michelin Star 2024</li>
-          <li>Top 10 Cafés in Lagos - Culinary Guide</li>
-          <li>"Best Café Experience" - Food Magazine</li>
+          <li>Culinary Excellence Award – 2022</li>
+          <li>Restaurant of the Year – 2023</li>
+          <li>"Best Fine Dining Experience – Foodie Magazine, 2023</li>
         </ul>
       </div>
 

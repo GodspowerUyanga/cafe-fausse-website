@@ -2,10 +2,22 @@ import React from 'react';
 import './Menu.css';
 
 const menuItems = {
-  Appetizers: [
-    { 
+  Starters: [
+  {
+    name: 'Bruschetta',
+    price: '$8.50',
+    description: 'Fresh tomatoes, basil, olive oil, and toasted baguette slices.',
+    image: 'https://images.unsplash.com/photo-1464347744102-11db6282f854?crop=entropy&cs=tinysrgb&fit=crop&w=400&q=80' 
+  },
+    {
+    name: 'Caesar Salad',
+    price: '$9.00',
+    description: 'Crisp romaine with homemade Caesar dressing.',
+    image: 'https://www.themediterraneandish.com/wp-content/uploads/2024/04/The-Mediterranean-Dish-Caesar-Salad-LEAD-7.jpg'
+  },
+   { 
       name: 'Suya Skewers', 
-      price: '$12', 
+      price: '$8.50', 
       description: 'Spicy Nigerian beef skewers, grilled to perfection.', 
       image: 'https://www.dashofjazz.com/wp-content/uploads/2025/06/Dash-of-Jazz-Oven-Baked-Suya-6.jpg'
     },
@@ -28,7 +40,25 @@ const menuItems = {
       image: 'https://www.foodandwine.com/thmb/_MQw4TGJ9dR7nvmMayhjIhdqwwM%3D/1500x0/filters%3Ano_upscale%28%29%3Amax_bytes%28150000%29%3Astrip_icc%28%29/Plantain-Chips-FT-RECIPE0623-24212663ea004a3eaccd777221489165.jpg'
     },
   ],
-  Mains: [
+  "Main Courses": [
+      {
+    name: 'Grilled Salmon',
+    price: '$22.00',
+    description: 'Served with lemon butter sauce and seasonal vegetables.',
+    image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=crop&w=400&q=80'
+  },
+  {
+    name: 'Ribeye Steak',
+    price: '$28.00',
+    description: '12 oz prime cut with garlic mashed potatoes.',
+    image: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?crop=entropy&cs=tinysrgb&fit=crop&w=400&q=80'
+  },
+  {
+    name: 'Vegetable Risotto',
+    price: '$18.00',
+    description: 'Creamy Arborio rice with wild mushrooms.',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?crop=entropy&cs=tinysrgb&fit=crop&w=400&q=80'
+  },
     { 
       name: 'Jollof Rice with Chicken', 
       price: '$18', 
@@ -55,12 +85,19 @@ const menuItems = {
     },
   ],
   Desserts: [
-    { 
-      name: 'Tiramisu', 
-      price: '$12', 
-      description: 'Classic Italian dessert with mascarpone and espresso.', 
-      image: 'https://mediterraneantaste.com/wp-content/uploads/2023/11/tiramisu-4583.jpg'
+      {
+    name: 'Tiramisu',
+    price: '$7.50',
+    description: 'Classic Italian dessert with mascarpone.',
+    image: 'https://mediterraneantaste.com/wp-content/uploads/2023/11/tiramisu-4583.jpg'
+     },
+    {
+    name: 'Cheesecake',
+    price: '$7.00',
+    description: 'Creamy cheesecake with berry compote.',
+    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?crop=entropy&cs=tinysrgb&fit=crop&w=400&q=80'
     },
+
     { 
       name: 'Chin Chin', 
       price: '$8', 
@@ -81,6 +118,30 @@ const menuItems = {
     },
   ],
   Beverages: [
+    {
+    name: 'Red Wine (Glass)',
+    price: '$10.00',
+    description: 'A selection of Italian reds.',
+    image: 'https://vinepair.com/wp-content/uploads/2023/04/a-visual-guide-to-northern-italys-light-bodied-reds-card-375x450.jpg'
+  },
+  {
+    name: 'White Wine (Glass)',
+    price: '$9.00',
+    description: 'Crisp and refreshing.',
+    image: 'https://www.domusvini.eu/wp-content/uploads/2023/11/white-wine.jpeg'
+  },
+  {
+    name: 'Craft Beer',
+    price: '$6.00',
+    description: 'Local artisan brews.',
+    image: 'https://njoycostabrava.com/wp-content/uploads/2025/01/njoy-costa-brava-searching-for-catalan-craft-beers-la-pirata-brewing-1024x614.jpg'
+  },
+  {
+    name: 'Espresso',
+    price: '$3.00',
+    description: 'Strong and aromatic.',
+    image: 'https://thumbs.dreamstime.com/b/strong-aromatic-espresso-coffee-27666243.jpg'
+  },
     { 
       name: 'Cappuccino', 
       price: '$6', 

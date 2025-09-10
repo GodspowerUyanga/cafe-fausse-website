@@ -27,9 +27,10 @@ function Footer() {
       <div className="footer-top">
         <div className="footer-contact">
           <h3>Café Fausse</h3>
-          <p>No 23, Banana Island, Lagos</p>
-          <p>Phone: +234 123 456 7890</p>
-          <p>Hours: Mon-Sun, 8am - 10pm</p>
+          <p>1234 Culinary Ave, Suite 100, Washington, DC 20002</p>
+          <p>Phone:  (202) 555-4567</p>
+          <p>Hours: Mon-Sat, 5pm - 11pm</p>
+          <p>       Sun, 5pm - 9pm</p>
         </div>
         <div className="footer-newsletter">
           <h3>Join Our Newsletter</h3>

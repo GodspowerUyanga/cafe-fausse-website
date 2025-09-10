@@ -37,6 +37,13 @@
   height: 350px; /* increased for better display of larger images */
   object-fit: cover;
 }
+.gallery-item img.image1 {
+  width: 100%;
+  height: 300px;   /* ✅ Best size for about/hero style images */
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
 
 
 .gallery-info {
